@@ -52,18 +52,18 @@ To setup Zephyr on your machine for running modules on BeagleConnect Freedom, fo
     .. code-block:: shell-session
 
         cd ~
-        wget https://github.com/zephyrproject-rtos/sdk-ng/releases/download/v0.15.1/zephyr-sdk-0.16.8_linux-aarch64_minimal.tar.gz
+        wget https://github.com/zephyrproject-rtos/sdk-ng/releases/download/v0.16.8/zephyr-sdk-0.16.8_linux-aarch64_minimal.tar.xz
         wget -O - https://github.com/zephyrproject-rtos/sdk-ng/releases/download/v0.16.8/sha256.sum | shasum --check --ignore-missing
 
 .. tip::
     Find the all releases on `Zephyr SDK Tags <https://github.com/zephyrproject-rtos/sdk-ng/tags>`_ page, change to the version of the sdk according to your requirement.
-    Also, you may replace ``aarach64``  with the host system you are currently working with.
+    Also, you may replace ``aarch64``  with the host system you are currently working with.
 
 1. Extract the Zephyr SDK bundle:
     
     .. code-block:: shell-session
         
-        tar xf zephyr-sdk-0.16.8_linux-aarch64_minimal.tar.gz
+        tar xf zephyr-sdk-0.16.8_linux-aarch64_minimal.tar.xz
 
 .. important::
     
